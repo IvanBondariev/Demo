@@ -1,2 +1,1 @@
-#Demo project for lesson witr
-Added new kod 
+This demo project for lesson witr
