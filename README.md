@@ -1,2 +1,2 @@
-# first-project
-# first-project
+#Demo project for lesson witr
+Added new kod 
