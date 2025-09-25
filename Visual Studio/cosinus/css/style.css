@@ -1,0 +1,16 @@
+body {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.list {
+    list-style-position: inside;
+    text-align: center;
+}
+h1 {
+    text-align: center;
+    color: skyblue
+}
+li {
+    margin: 0 10px;
+    font-size: 18px;
+    padding: 3px;
+}
